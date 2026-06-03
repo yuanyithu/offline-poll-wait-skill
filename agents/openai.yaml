@@ -1,0 +1,4 @@
+interface:
+  display_name: "Offline Poll Wait"
+  short_description: "Block Codex with a safe local polling wait for long experiments."
+  default_prompt: "Use $offline-poll-wait to wait for this long-running experiment with a foreground blocking tool call, a carefully designed offline checker, JSONL logs, and a bounded timeout."
